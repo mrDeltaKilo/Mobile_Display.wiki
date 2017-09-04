@@ -1,4 +1,1 @@
-=encoding utf8
-
-=head2
-Mobile_Display
+Mobile_Display reference.
